@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "esecom-timeline/timeline",
+	"version": "1.0.0",
+	"title": "Timeline",
+	"category": "design",
+	"icon": "backup",
+	"description": "Company history, milestones or project steps along a line – alternating or one-sided.",
+	"keywords": [ "history", "milestones", "chronology", "Zeitleiste", "Geschichte", "Chronik" ],
+	"textdomain": "esecom-timeline",
+	"attributes": {
+		"layout": { "type": "string", "enum": [ "alternate", "left" ], "default": "alternate" },
+		"animate": { "type": "boolean", "default": true },
+		"titleLevel": { "type": "number", "default": 3 },
+		"lineColor": { "type": "string" },
+		"accentColor": { "type": "string" }
+	},
+	"providesContext": {
+		"esecom-timeline/titleLevel": "titleLevel"
+	},
+	"styles": [
+		{ "name": "glow", "label": "Glow", "isDefault": true },
+		{ "name": "light", "label": "Light" },
+		{ "name": "minimal", "label": "Minimal" }
+	],
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": { "background": true, "text": true, "gradients": true, "link": true },
+		"spacing": { "padding": true, "margin": [ "top", "bottom" ] }
+	},
+	"example": {
+		"innerBlocks": [
+			{ "name": "esecom-timeline/station", "attributes": { "year": "2019", "title": "Founded" }, "innerBlocks": [ { "name": "core/paragraph", "attributes": { "content": "The first idea, the first customer." } } ] },
+			{ "name": "esecom-timeline/station", "attributes": { "year": "2022", "title": "Second location" }, "innerBlocks": [ { "name": "core/paragraph", "attributes": { "content": "Growing step by step." } } ] }
+		]
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

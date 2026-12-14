@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "esecom-timeline/station",
+  "version": "1.0.0",
+  "title": "Timeline station",
+  "category": "design",
+  "icon": "marker",
+  "description": "One point on the timeline: year or date, title, optional image and text.",
+  "textdomain": "esecom-timeline",
+  "parent": [
+    "esecom-timeline/timeline"
+  ],
+  "usesContext": [
+    "esecom-timeline/titleLevel"
+  ],
+  "attributes": {
+    "year": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "imageId": {
+      "type": "number",
+      "default": 0
+    },
+    "imageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "reusable": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "render": "file:./render.php"
+}

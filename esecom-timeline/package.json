@@ -1,0 +1,25 @@
+{
+	"name": "esecom-timeline",
+	"version": "1.0.0",
+	"description": "[ESeCom] Timeline – timeline and company history block",
+	"author": "ES eCommerce <support@esecom.de>",
+	"license": "GPL-2.0-or-later",
+	"private": true,
+	"scripts": {
+		"build": "wp-scripts build --webpack-copy-php",
+		"start": "wp-scripts start --webpack-copy-php",
+		"lint:js": "wp-scripts lint-js src",
+		"lint:css": "wp-scripts lint-style \"src/**/*.scss\"",
+		"plugin-zip": "wp-scripts plugin-zip",
+		"i18n": "python3 bin/i18n.py ."
+	},
+	"files": [
+		"esecom-timeline.php",
+		"readme.txt",
+		"build",
+		"languages"
+	],
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0"
+	}
+}

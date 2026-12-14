@@ -1,0 +1,100 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: esecom-timeline 1.0.0\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: esecom-timeline\n"
+
+msgid "Timeline block for company history, milestones and project steps: year, title, image and text per station, alternating or one-sided, with Glow, Light and Minimal styles."
+msgstr "Zeitleisten-Block für Firmengeschichte, Meilensteine und Projektschritte: Jahr, Titel, Bild und Text je Station, abwechselnd oder einseitig, in den Stilen Glut, Hell und Schlicht."
+
+msgid "[ESeCom] Timeline"
+msgstr "[ESeCom] Timeline"
+
+msgid "Layout"
+msgstr "Darstellung"
+
+msgid "Arrangement"
+msgstr "Anordnung"
+
+msgid "Alternating left and right"
+msgstr "Abwechselnd links und rechts"
+
+msgid "Line on the left"
+msgstr "Linie links"
+
+msgid "On small screens the line is always on the left."
+msgstr "Auf schmalen Bildschirmen steht die Linie immer links."
+
+msgid "Heading level of the titles"
+msgstr "Überschriften-Ebene der Titel"
+
+msgid "Fade in while scrolling"
+msgstr "Beim Scrollen einblenden"
+
+msgid "Switched off automatically for visitors who prefer reduced motion."
+msgstr "Für Besucher, die reduzierte Bewegung eingestellt haben, automatisch aus."
+
+msgid "Timeline"
+msgstr "Zeitleiste"
+
+msgid "Line"
+msgstr "Linie"
+
+msgid "Titles and points"
+msgstr "Titel und Punkte"
+
+msgid "What happened? A few sentences are enough."
+msgstr "Was ist passiert? Ein paar Sätze reichen."
+
+msgid "Replace image"
+msgstr "Bild ersetzen"
+
+msgid "Add image"
+msgstr "Bild hinzufügen"
+
+msgid "Image"
+msgstr "Bild"
+
+msgid "Alternative text"
+msgstr "Alternativtext"
+
+msgid "Remove image"
+msgstr "Bild entfernen"
+
+msgid "Year"
+msgstr "Jahr"
+
+msgid "Title"
+msgstr "Titel"
+
+msgctxt "block title"
+msgid "Timeline"
+msgstr "Zeitleiste"
+
+msgctxt "block title"
+msgid "Timeline station"
+msgstr "Station der Zeitleiste"
+
+msgctxt "block description"
+msgid "Company history, milestones or project steps along a line – alternating or one-sided."
+msgstr "Firmengeschichte, Meilensteine oder Projektschritte entlang einer Linie – abwechselnd oder einseitig."
+
+msgctxt "block description"
+msgid "One point on the timeline: year or date, title, optional image and text."
+msgstr "Ein Punkt auf der Zeitleiste: Jahr oder Datum, Titel, optional Bild und Text."
+
+msgctxt "block style label"
+msgid "Glow"
+msgstr "Glut"
+
+msgctxt "block style label"
+msgid "Light"
+msgstr "Hell"
+
+msgctxt "block style label"
+msgid "Minimal"
+msgstr "Schlicht"
