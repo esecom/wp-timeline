@@ -341,14 +341,34 @@
 }
 
 // ---- Einblenden beim Scrollen (nur mit JavaScript, siehe view.js) -----------------------------
+// Nur Inhalt und Punkt blenden ein – die Linie bleibt durchgehend stehen.
 
 .esecom-tl.is-animated .esecom-tl-station {
-	opacity: 0;
-	transform: translateY(24px);
-	transition: opacity 0.7s ease, transform 0.7s ease;
+	.esecom-tl-station__meta,
+	.esecom-tl-station__body {
+		opacity: 0;
+		transform: translateY(24px);
+		transition: opacity 0.7s ease, transform 0.7s ease;
+	}
+
+	.esecom-tl-station__body {
+		transition-delay: 0.12s;
+	}
+
+	&::after {
+		opacity: 0;
+		transition: opacity 0.7s ease;
+	}
 
 	&.is-visible {
-		opacity: 1;
-		transform: none;
+		.esecom-tl-station__meta,
+		.esecom-tl-station__body {
+			opacity: 1;
+			transform: none;
+		}
+
+		&::after {
+			opacity: 1;
+		}
 	}
 }

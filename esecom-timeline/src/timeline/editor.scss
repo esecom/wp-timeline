@@ -1,5 +1,6 @@
 // Im Editor sofort sichtbar, auch bei aktivierter Einblend-Animation.
-.editor-styles-wrapper .esecom-tl .wp-block-esecom-timeline-station {
+.editor-styles-wrapper .esecom-tl .esecom-tl-station__meta,
+.editor-styles-wrapper .esecom-tl .esecom-tl-station__body {
 	opacity: 1;
 	transform: none;
 }
