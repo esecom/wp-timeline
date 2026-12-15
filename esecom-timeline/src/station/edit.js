@@ -8,17 +8,37 @@ import {
 	BlockControls,
 	InspectorControls,
 } from '@wordpress/block-editor';
-import { Button, PanelBody, TextareaControl, ToolbarButton } from '@wordpress/components';
+import {
+	Button,
+	PanelBody,
+	TextareaControl,
+	ToolbarButton,
+} from '@wordpress/components';
 
-const TEMPLATE = [ [ 'core/paragraph', { placeholder: __( 'What happened? A few sentences are enough.', 'esecom-timeline' ) } ] ];
+const TEMPLATE = [
+	[
+		'core/paragraph',
+		{
+			placeholder: __(
+				'What happened? A few sentences are enough.',
+				'esecom-timeline'
+			),
+		},
+	],
+];
 const ALLOWED = [ 'core/paragraph', 'core/list', 'core/buttons', 'core/quote' ];
 
 export default function Edit( { attributes, setAttributes, context } ) {
 	const { year, title, imageId, imageUrl, imageAlt } = attributes;
 	const level = context[ 'esecom-timeline/titleLevel' ] || 3;
 
-	const blockProps = useBlockProps( { className: 'esecom-tl-station' + ( imageUrl ? ' has-image' : '' ) } );
-	const innerBlocksProps = useInnerBlocksProps( {}, { template: TEMPLATE, allowedBlocks: ALLOWED, templateLock: false } );
+	const blockProps = useBlockProps( {
+		className: 'esecom-tl-station' + ( imageUrl ? ' has-image' : '' ),
+	} );
+	const innerBlocksProps = useInnerBlocksProps(
+		{},
+		{ template: TEMPLATE, allowedBlocks: ALLOWED, templateLock: false }
+	);
 
 	const onSelect = ( media ) =>
 		setAttributes( {
@@ -26,7 +46,8 @@ export default function Edit( { attributes, setAttributes, context } ) {
 			imageUrl: media.sizes?.large?.url || media.url,
 			imageAlt: media.alt || '',
 		} );
-	const removeImage = () => setAttributes( { imageId: 0, imageUrl: '', imageAlt: '' } );
+	const removeImage = () =>
+		setAttributes( { imageId: 0, imageUrl: '', imageAlt: '' } );
 
 	return (
 		<>
@@ -38,7 +59,9 @@ export default function Edit( { attributes, setAttributes, context } ) {
 						value={ imageId }
 						render={ ( { open } ) => (
 							<ToolbarButton onClick={ open }>
-								{ imageUrl ? __( 'Replace image', 'esecom-timeline' ) : __( 'Add image', 'esecom-timeline' ) }
+								{ imageUrl
+									? __( 'Replace image', 'esecom-timeline' )
+									: __( 'Add image', 'esecom-timeline' ) }
 							</ToolbarButton>
 						) }
 					/>
@@ -48,12 +71,21 @@ export default function Edit( { attributes, setAttributes, context } ) {
 				<InspectorControls>
 					<PanelBody title={ __( 'Image', 'esecom-timeline' ) }>
 						<TextareaControl
-							label={ __( 'Alternative text', 'esecom-timeline' ) }
+							label={ __(
+								'Alternative text',
+								'esecom-timeline'
+							) }
 							value={ imageAlt }
-							onChange={ ( value ) => setAttributes( { imageAlt: value } ) }
+							onChange={ ( value ) =>
+								setAttributes( { imageAlt: value } )
+							}
 							__nextHasNoMarginBottom
 						/>
-						<Button variant="secondary" isDestructive onClick={ removeImage }>
+						<Button
+							variant="secondary"
+							isDestructive
+							onClick={ removeImage }
+						>
 							{ __( 'Remove image', 'esecom-timeline' ) }
 						</Button>
 					</PanelBody>
@@ -65,14 +97,20 @@ export default function Edit( { attributes, setAttributes, context } ) {
 						tagName="p"
 						className="esecom-tl-station__year"
 						value={ year }
-						onChange={ ( value ) => setAttributes( { year: value } ) }
+						onChange={ ( value ) =>
+							setAttributes( { year: value } )
+						}
 						placeholder={ __( 'Year', 'esecom-timeline' ) }
 						allowedFormats={ [] }
 						disableLineBreaks
 					/>
 					{ imageUrl && (
 						<figure className="esecom-tl-station__figure">
-							<img className="esecom-tl-station__img" src={ imageUrl } alt={ imageAlt } />
+							<img
+								className="esecom-tl-station__img"
+								src={ imageUrl }
+								alt={ imageAlt }
+							/>
 						</figure>
 					) }
 				</div>
@@ -81,9 +119,15 @@ export default function Edit( { attributes, setAttributes, context } ) {
 						tagName={ `h${ level }` }
 						className="esecom-tl-station__title"
 						value={ title }
-						onChange={ ( value ) => setAttributes( { title: value } ) }
+						onChange={ ( value ) =>
+							setAttributes( { title: value } )
+						}
 						placeholder={ __( 'Title', 'esecom-timeline' ) }
-						allowedFormats={ [ 'core/bold', 'core/italic', 'core/link' ] }
+						allowedFormats={ [
+							'core/bold',
+							'core/italic',
+							'core/link',
+						] }
 						disableLineBreaks
 					/>
 					<div { ...innerBlocksProps } />

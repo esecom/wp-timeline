@@ -46,10 +46,12 @@ No. The content lives in your post like any other block. There are no settings, 
 
 == Screenshots ==
 
-1. Style “Glow”, alternating.
-2. Style “Light”, line on the left.
-3. On a phone.
-4. Editing in the block editor.
+1. Style “Glow”, alternating left and right.
+2. Style “Light” with the line on the left.
+3. Style “Minimal”.
+4. On a phone the line is always on the left.
+5. Timeline settings in the block editor.
+6. Choosing the style and the colours of line, titles and points.
 
 == Changelog ==
 

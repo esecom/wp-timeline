@@ -15,7 +15,14 @@
 	position: relative;
 	box-sizing: border-box;
 	overflow: hidden;
-	padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 4vw, 2rem);
+	// Seitlicher Abstand an der Liste: Themes setzen bei „Volle Breite“ das Padding des Blocks oft auf 0.
+	padding-top: clamp(3rem, 6vw, 5rem);
+	padding-bottom: clamp(3rem, 6vw, 5rem);
+
+	.esecom-tl__list {
+		padding-left: clamp(1rem, 4vw, 2rem);
+		padding-right: clamp(1rem, 4vw, 2rem);
+	}
 
 	&:not(.has-background) {
 		background-color: #22201e;
